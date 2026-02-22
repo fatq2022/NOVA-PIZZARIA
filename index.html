@@ -1,0 +1,45 @@
+<<!DOCTYPE html>
+<html>
+<head>
+    <title>Pizzaria</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+
+<body>
+    <div class="topnav">
+        <a class="active" href="#">Pizzaria</a>
+    </div>
+
+    <div class="row">
+        <div class="imgDiv"> 
+            <img class="img-responsive" src="pizza.png">
+        </div>
+        <div class="menuDiv">
+            <button id="menuList" onclick="getMenu()">Mostrar Menu</button>
+            <div id="displayMenu"></div>
+        </div>
+    </div>
+    
+    <hr>
+
+    <div class="newRow">
+        <div class="block1">
+            <input id="addItem" placeholder="Nome da Pizza"> <br><br>
+            <button class="btn btn-success" onclick="addTop()">Sugerir Pizza</button><br><br>
+            <button class="btn btn-danger" onclick="undoAdd()">Apagar Sugestão</button><br><br>
+            <button id="addToppings" onclick="addItem()">Ver Pizzas p/ Comprar</button>
+            
+            <h3 id="valorTotal" style="color: yellow; font-family: cursive;">Total da Compra: R$ 0.00</h3>
+        </div>
+        
+        <div class="block2">
+            <div id="displayAddedMenu"></div>
+        </div>
+    </div>
+</body>
+</html>
